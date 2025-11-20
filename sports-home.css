@@ -1,0 +1,178 @@
+#one
+{
+margin:0px;
+padding:0px;
+border:solid #336699;
+background-color:#336699;
+font-family: Arial Black;
+
+}
+#two
+
+{
+	width:140px;
+	hright:125px;
+margin:10px 10px 10px 10px;
+}
+
+#three
+
+{
+margin:10px 50px 10px 300px;
+position:absolute;
+top: 40px;
+text-align: center;
+}
+#home
+{
+font-size: 20px;	
+}
+*
+{
+	box-sizing:border-box;
+}
+.parent
+{
+	display:flex;
+}
+.child
+{
+border:1px solid white;
+float:left;
+width:50%;	
+}
+#four
+{
+margin:30PX;
+padding:10PX;	
+  list-style: none;
+}
+
+ul li::before {
+  content: "\2022";
+  color: red;
+  font-weight: bold;
+  display: inline-block; 
+  width: 1em;
+  margin-left: -1em;
+}
+
+#five
+{
+font-size: 25px;
+margin-bottom: 5px;
+font-weight: bold;
+text-transform: uppercase;
+}
+#six
+{
+margin:30PX;
+padding:10PX;
+
+}
+#seven
+{
+font-size: 25px;
+margin-bottom: 5px;
+font-weight: bold;
+text-transform: uppercase;	
+}
+.table{
+
+display: grid;
+
+grid-template-columns: 1fr 1fr 1fr;
+
+column-gap: 5px;
+text-align:center;
+}
+#mug
+{
+float:right;
+  width: 20.33%;
+  padding: 5px;	
+
+}
+.data{
+
+display: grid;
+
+grid-template-columns: 1fr 1fr 1fr;
+
+column-gap: 5px;
+text-align:center;
+}
+#cup
+{
+float:right;
+  width: 20.33%;
+  padding: 5px;	
+
+}
+*
+{
+	box-sizing:border-box;
+}
+.idea
+{
+display:flex;
+}
+.summery
+{
+border:1px solid white;
+float:left;
+width:50%;	
+}
+#eight
+{
+margin:20PX;
+padding:10PX;
+text-align:center;		
+}
+
+#nine
+{
+font-size:25px;
+margin-bottom: 5px;
+font-weight: bold;
+text-transform: uppercase;
+text-align:center;
+}
+#ten
+{
+margin:20PX;
+padding:10PX;
+text-align:center;	
+
+}
+#eleven
+{
+font-size:25px;
+margin-bottom: 5px;
+font-weight: bold;
+text-transform: uppercase;	
+text-align:center;
+}
+#twelve
+{
+margin:20PX;
+padding:10PX;
+text-align:center;	
+
+}
+#thirteen
+{
+font-size:25px;
+margin-bottom: 5px;
+font-weight: bold;
+text-transform: uppercase;
+}
+#gun
+{
+width:800px;
+margin:70px auto 0;
+padding:10px;
+border:solid;
+text-align:center;	
+} 
+@media only screen and (max-width: 600px)

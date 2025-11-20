@@ -1,0 +1,67 @@
+#one
+{
+margin:0px;
+padding:0px;
+border:solid #336699;
+background-color:#336699;
+font-family: Arial Black;
+}
+#two
+
+{
+	width:125px;
+	height:100px;
+margin:10px 10px 10px 10px;
+}
+
+#three
+{
+margin:10px 50px 10px 300px;
+position:absolute;
+top: 40px;
+text-align: center;
+}
+#about
+{
+font-size: 20px;	
+}
+#four
+{
+font-size: 20px;
+margin:40px;
+margin-bottom: 5px;
+font-weight: bold;
+text-transform: uppercase;
+}
+#six
+{
+font-size: 30px;
+font-weight: bold;	
+}
+
+*
+{
+box-sizing:border-box;
+}
+.parent
+{
+	display:flex;
+}
+.child
+{
+border:1px solid white;
+float:left;
+width:50%;	
+}
+#mug
+{
+margin:30PX;
+padding:10PX;	
+list-style: none;
+}
+#seven
+{
+margin:30PX;
+padding:10PX;
+}
+

@@ -1,0 +1,40 @@
+#one
+{
+margin:0px;
+padding:0px;
+border:solid #336699;
+background-color:#336699;
+font-family: Arial Black;
+}
+#two
+
+{
+	width:125px;
+	hright:125px;
+margin:10px 10px 10px 10px;
+}
+#three
+
+{
+margin:10px 50px 10px 300px;
+position:absolute;
+top: 40px;
+text-align: center;
+}
+
+#four
+{
+background-image:url('sponsor.jpg');
+  background-position: center;
+  background-size: cover;
+  color: White;
+font-family:Arial;
+}
+#five
+{
+width:700px;
+box-shadow: 20px 20px 50px grey;
+padding:50px;
+margin:1% auto 0;
+text-align:left;
+} 

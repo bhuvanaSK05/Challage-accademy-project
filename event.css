@@ -1,0 +1,29 @@
+#one
+{
+margin:0px;
+padding:0px;
+border:solid #336699;
+background-color:#336699;
+font-family: Arial Black;
+}
+#two
+{
+width:125px;
+height:90px;
+margin:10px 10px 10px 10px;
+}
+#three
+{
+margin:10px 50px 10px 300px;
+position:absolute;
+top: 40px;
+text-align: center;
+}
+#five
+{
+font-size: 25px;
+margin-bottom: 5px;
+font-weight: bold;
+text-transform: uppercase;
+
+}
